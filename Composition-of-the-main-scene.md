@@ -4,6 +4,7 @@ The main scene features the following components:
 - the camera
 - a spawner
 - the gui
+
 and some nodes for testing purposes like
 - an enemy
 - a static object to test collisions

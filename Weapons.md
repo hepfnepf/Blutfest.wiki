@@ -7,4 +7,22 @@ A gun has
 
 They can be gained from pick-ups.
 
-Currently only one gun is implemented: The Pistol.
+# Guns Implemented
+## Pistol
+* Clipszie: 15
+* Damage: 20
+* Range: 30
+* Fire rate: infinite
+* Reloading:1
+* Spread: low
+* Recoil: low
+Shoots as fast as you can click.
+## Standard Rifle
+Clipszie: 20
+* Damage: 20
+* Range: 300
+* Fire rate: 1.7
+* Reloading:1.5
+* Spread: low
+* Recoil: middle
+You want to hear something interesting about this rifle? There is nothing! Its the most normie gun you can come up with. And therefore the weapon you start with.

@@ -1,11 +1,13 @@
-The main scene features the following components:
-- the map and its borders
+The main Game scene features the following components:
+- the map node
 - the player
 - the camera
 - a spawner
 - the gui
 
-and some nodes for testing purposes like
+and often some nodes for testing purposes like
 - an enemy
 - a static object to test collisions
-- a gun pick-up
+- a gun item
+
+The Game node itself is supposed to store an manage level.

@@ -1,1 +1,1 @@
-# Welcome to the Blutfestr wiki!
+# Welcome to the Blutfest wiki!

@@ -13,3 +13,6 @@ Slows down time
 Makes invincible
 * Bullet Rain:
 Fire rate is increased, reloading gets skipped
+
+# Code
+Items are usally split in 2 nodes: The item as an object placed in the world, that can be picked up. And its effect. There are superclasses for both to be inherited from, when creating a new Item.

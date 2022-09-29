@@ -10,4 +10,4 @@ and often some nodes for testing purposes like
 - a static object to test collisions
 - a gun item
 
-The Game node itself is supposed to store an manage level.
+The Game node itself is supposed to store and manage the level.

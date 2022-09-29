@@ -6,3 +6,7 @@ Slows down time.
 Makes invincible.
 # Bullet Rain
 Fire rate is increased, reloading gets skipped.
+# Ice
+Halts the enemy.
+# Runner
+Increases the moving speed.

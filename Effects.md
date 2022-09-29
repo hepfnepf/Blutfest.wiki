@@ -10,3 +10,5 @@ Fire rate is increased, reloading gets skipped.
 Halts the enemy.
 # Runner
 Increases the moving speed.
+# Bullet Spiral
+Shooting bullets in a spiral pattern.

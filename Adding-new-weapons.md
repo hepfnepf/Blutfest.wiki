@@ -1,4 +1,3 @@
-# Adding new weapons
 This guide explains how to add a new weapon to the game. There are 3 basic steps
 1. Creating the weapon
 2. Creating the weapon item

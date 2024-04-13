@@ -12,3 +12,7 @@ Halts the enemy.
 Increases the moving speed.
 # Bullet Spiral
 Shooting bullets in a spiral pattern.
+# Add time to items
+Increases item duration of all currently spawned items.
+# Point
+Gives the according amount of points.

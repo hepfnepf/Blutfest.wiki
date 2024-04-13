@@ -18,7 +18,7 @@ They can be gained from pick-ups.
 * Recoil: low
 Shoots as fast as you can click.
 ## Standard Rifle
-Clipszie: 20
+* Clipsize: 20
 * Damage: 20
 * Range: 300
 * Fire rate: 1.7
@@ -27,7 +27,7 @@ Clipszie: 20
 * Recoil: middle
 You want to hear something interesting about this rifle? There is nothing! Its the most normie gun you can come up with. And therefore the weapon you start with.
 ## AK47
-Clipsize: 15
+* Clipsize: 15
 * Damage: 15
 * Range: 300
 * Fire rate: 8
@@ -36,7 +36,7 @@ Clipsize: 15
 * Recoil: low/middle
 Deadly accuracy for the first couple of shots. At least if you aren't moving. This weapons recoil depends on the moving speed.
 ## IcicleGun
-Clipsize: 15
+* Clipsize: 15
 * Damage: 50
 * Range: 300
 * Fire rate: 2
@@ -45,7 +45,7 @@ Clipsize: 15
 * Recoil: low
 Brrrr...It's cold in here. When an enemy gets shoot, there is a 20% chance he gets frozen.
 ## Short Shotgun
-Clipsiez: 7
+* Clipsize: 7
 * Damage: 16*10
 * Range: 300*
 * Fire rate: 0.9
@@ -54,7 +54,7 @@ Clipsiez: 7
 * Recoil: middle
 Wreck everything up-close. The bullets really have some punch over short areas, but damage gets reduced with traveled distance.
 ## Long Range Shotgun
-Clipsize: 7
+* Clipsize: 7
 * Damage: 16*10
 * Range: 300
 * Fire rate: 0.9
@@ -63,7 +63,7 @@ Clipsize: 7
 * Recoil: low
 You thought pump guns are only for close distance? This one doesn't seem to know.
 ## Trap Canon
-Clipsiez: 17
+* Clipsize: 17
 * Damage: 45
 * Range: 1150
 * Fire rate: 7

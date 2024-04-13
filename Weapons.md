@@ -71,3 +71,51 @@ You thought pump guns are only for close distance? This one doesn't seem to know
 * Spread: low
 * Recoil: very low
 Drops sloly moving spike-balls all over the floor.
+## Bazooka
+* Clipsize: 6
+* Damage: 0
+* Explosion damage: 95
+* Range: 9000
+* Fire rate: 1
+* Reloading: 2
+* Spread: low
+* Recoil: very low
+Shoots missles that cause a huge explosion.
+## Charge gun
+* Clipsize: 1
+* Damage: 200 - 2000
+* Range: 20000
+* Fire rate: 1
+* Reloading: 0
+* Spread: none
+* Recoil: none
+Charges up a orb, that causes damage depending on how much you charged it. Will continue its flight until all damage it's dealt.
+## Machine gun
+* Clipsize: 280
+* Damage: 25
+* Range: 5000
+* Fire rate: 50
+* Reloading: 4
+* Spread: medium
+* Recoil: medium
+Shoots lots of bullets, but halfs your moving speed while shooting.
+## Machinezooka
+* Clipsize: 19
+* Damage: 25
+* Explosion Damage: 25
+* Range: 2700
+* Fire rate: 9
+* Reloading: 3
+* Spread: small
+* Recoil: huge
+Shoots lots of exploding missles. Occasionally event hits an targtet.
+## Machinezooka
+* Clipsize: 19
+* Damage: 25
+* Explosion Damage: 25
+* Range: 2700
+* Fire rate: 9
+* Reloading: 3
+* Spread: small
+* Recoil: huge
+Shoots lots of exploding missles. Occasionally event hits an targtet.

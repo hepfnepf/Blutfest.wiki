@@ -108,14 +108,4 @@ Shoots lots of bullets, but halfs your moving speed while shooting.
 * Reloading: 3
 * Spread: small
 * Recoil: huge
-Shoots lots of exploding missles. Occasionally event hits an targtet.
-## Machinezooka
-* Clipsize: 19
-* Damage: 25
-* Explosion Damage: 25
-* Range: 2700
-* Fire rate: 9
-* Reloading: 3
-* Spread: small
-* Recoil: huge
-Shoots lots of exploding missles. Occasionally event hits an targtet.
+Shoots lots of exploding missles. Occasionally event hits a targtet.

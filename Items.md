@@ -10,6 +10,7 @@ Currently Implemented:
 * [Bullet Rain](https://github.com/hepfnepf/TopDownShooter/wiki/Effects#bullet-rain)
 * [Runner](https://github.com/hepfnepf/Blutfest/wiki/Effects#runner)
 * [Points](https://github.com/hepfnepf/Blutfest/wiki/Effects#point)
+* [Drop Spike Balls](https://github.com/hepfnepf/Blutfest/wiki/Effects#drop-spike-balls)
 ## Enviroment
 * [Bullet Time](https://github.com/hepfnepf/TopDownShooter/wiki/Effects#bullet-time)
 * [Bullet Spiral](https://github.com/hepfnepf/Blutfest/wiki/Effects#bullet-spiral)

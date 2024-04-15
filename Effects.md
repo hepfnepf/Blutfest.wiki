@@ -16,3 +16,5 @@ Shooting bullets in a spiral pattern.
 Increases item duration of all currently spawned items.
 # Point
 Gives the according amount of points.
+# Drop spike balls
+The player drops spike balls every couple of seconds.

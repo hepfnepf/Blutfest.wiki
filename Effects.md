@@ -4,7 +4,7 @@ Restores 50 hp.
 Slows down time.
 # Invincility
 Makes invincible.
-# Bullet Rain
+# Ammo Infinity
 Fire rate is increased, reloading gets skipped.
 # Ice
 Halts the enemy.

@@ -7,7 +7,7 @@ Currently Implemented:
 ## Player
 * [Health](https://github.com/hepfnepf/TopDownShooter/wiki/Effects#health)
 * [Invincility](https://github.com/hepfnepf/TopDownShooter/wiki/Effects#invincility)
-* [Bullet Rain](https://github.com/hepfnepf/TopDownShooter/wiki/Effects#bullet-rain)
+* [Ammo Infinity](https://github.com/hepfnepf/TopDownShooter/wiki/Effects#bullet-rain)
 * [Runner](https://github.com/hepfnepf/Blutfest/wiki/Effects#runner)
 * [Points](https://github.com/hepfnepf/Blutfest/wiki/Effects#point)
 * [Drop Spike Balls](https://github.com/hepfnepf/Blutfest/wiki/Effects#drop-spike-balls)
